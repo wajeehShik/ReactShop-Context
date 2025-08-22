@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# Simple React Store / متجر بسيط بـ React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 🌐 Project Description / وصف المشروع
 
-## Available Scripts
+**English:**  
+A simple e-commerce store built with React. Users can browse products, add them to the shopping cart, and toggle between light and dark mode. The project uses Context API for state management.
 
-In the project directory, you can run:
+**العربية:**  
+متجر إلكتروني بسيط مبني بـ React. يمكن للمستخدم تصفح المنتجات وإضافتها إلى السلة والتبديل بين الوضع الفاتح والداكن. يستخدم المشروع Context API لإدارة الحالة.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🎨 Features / المميزات
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Browse products easily / تصفح المنتجات بسهولة  
+- Add items to the cart / إضافة المنتجات إلى السلة  
+- Manage cart state with Context API / إدارة حالة السلة باستخدام Context API  
+- Dark Mode / الوضع الداكن  
+- Responsive design / تصميم متجاوب  
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🖼️ Screenshots / صور المشروع
 
-### `npm run build`
+**Light Mode / الوضع الفاتح**  
+![Light Mode](screenshots/light-mode.png)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+**Dark Mode / الوضع الداكن**  
+![Dark Mode](screenshots/dark-mode.png)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+> ضع صورك في مجلد `screenshots` أو استبدل الروابط بالصور الحقيقية.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## ⚙️ Technologies / التقنيات
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- React (Components, Hooks, Context API)  
+- CSS / SCSS  
+- Dark Mode Toggle  
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🛠️ How to Run / كيفية التشغيل
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+# Clone the repository / استنساخ المشروع
+git clone https://github.com/username/repo-name.git
 
-## Learn More
+# Go to project folder / ادخل مجلد المشروع
+cd repo-name
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Install dependencies / تثبيت الحزم
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Run the project / تشغيل المشروع
+npm start
+Project Structure
+src/
+├─ components/      # Components / مكونات التطبيق
+│  ├─ Navbar.js
+│  ├─ ProductCard.js
+│  └─ Cart.js
+├─ context/         # Context API / إدارة الحالة
+│  └─ CartContext.js
+├─ pages/           # Pages / صفحات التطبيق
+│  ├─ Home.js
+│  └─ Products.js
+├─ styles/          # CSS / التنسيقات
+│  └─ main.css
+├─ App.js           # Main App / الملف الرئيسي
+└─ index.js         # Entry Point / نقطة البداية
